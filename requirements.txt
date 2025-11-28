@@ -1,0 +1,12 @@
+streamlit
+edge-tts
+google-generativeai
+youtube-transcript-api
+beautifulsoup4
+requests
+deep-translator
+PyPDF2
+Pillow
+huggingface_hub
+pydub
+ffmpeg-python
